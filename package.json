@@ -10,8 +10,8 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.6",
-    "astro": "^5.13.2"
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "gh-pages": "^6.3.0",
