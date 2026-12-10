@@ -1,9 +1,15 @@
 ---
-import ErrorLayout from "../layouts/ErrorLayout.astro";
+import ErrorLayout from '../layouts/ErrorLayout.astro';
 Astro.response.status = 404;
 ---
 
-<ErrorLayout title="404 Not Found" errorNumber="404" errorName="ページが見つかりません" errorMessage="お探しのページは存在しないか、移動した可能性があります。" robots="noindex," />
+<ErrorLayout
+  title="404 Not Found"
+  errorNumber="404"
+  errorName="ページが見つかりません"
+  errorMessage="お探しのページは存在しないか、移動した可能性があります。"
+  robots="noindex,"
+/>
 
 <!-- <ErrorLayout
   title="401 Unauthorized"
