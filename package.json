@@ -7,7 +7,9 @@
     "build": "astro build",
     "deploy": "astro build && gh-pages -d dist",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",
