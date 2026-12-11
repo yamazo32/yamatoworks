@@ -17,7 +17,7 @@ body {
   margin: 0;
   padding: 0;
   color: #59493f;
-  font-family: "メイリオ", "Hiragino Kaku Gothic Pro", sans-serif;
+  font-family: 'メイリオ', 'Hiragino Kaku Gothic Pro', sans-serif;
   font-size: 14px;
   font-size: 1.4rem;
   line-height: 1.6;
@@ -30,11 +30,16 @@ a {
 }
 a:hover {
   color: darkgray;
-  transition: .5s;
+  transition: 0.5s;
 }
 
 /* typo */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-weight: 700;
   clear: both;
   margin: 0;
@@ -95,7 +100,10 @@ footer {
 }
 
 /* 背景色 */
-.top, .bottom, footer, .stage.even {
+.top,
+.bottom,
+footer,
+.stage.even {
   background-color: #fdf9f4;
 }
 
@@ -195,7 +203,7 @@ footer {
   }
   .header-navi li a {
     display: block;
-    padding: .3em 1em;
+    padding: 0.3em 1em;
   }
   .header-navi li a:hover {
     background-color: #f5e1c9;
@@ -240,7 +248,7 @@ footer {
   #menubtn i {
     font-size: 20px;
     font-size: 2rem;
-    padding: .3em .4em;
+    padding: 0.3em 0.4em;
   }
 
   /* トグルボタンに関連し、メニューを常に非表示に */
@@ -290,7 +298,7 @@ footer {
   }
   .header-navi li li a {
     display: block;
-    padding: .8em;
+    padding: 0.8em;
     color: #fff;
   }
   .header-navi .second-level {
@@ -383,7 +391,7 @@ footer {
   }
   .footer-navi li a {
     display: block;
-    padding: .3em 1em;
+    padding: 0.3em 1em;
   }
   .footer-navi li a:hover {
     background-color: #f5e1c9;
@@ -415,7 +423,7 @@ footer {
   counter-increment: list;
 }
 .sub-menu li:before {
-  content: counter(list) ".";
+  content: counter(list) '.';
 }
 .sub-menu li {
   display: inline-block;
@@ -492,13 +500,15 @@ footer {
   margin-right: auto;
   margin-left: auto;
 }
-.table th, .table td {
-  padding: .5em .8em;
+.table th,
+.table td {
+  padding: 0.5em 0.8em;
 }
 .table-line {
   border-top: 1px solid #eaeaea;
 }
-.table-line th, .table-line td {
+.table-line th,
+.table-line td {
   border-bottom: 1px solid #eaeaea;
 }
 .table-line th {
@@ -507,7 +517,7 @@ footer {
 
 /* 流れについて */
 .flow p {
-  margin: .5em 0 0;
+  margin: 0.5em 0 0;
 }
 
 @media screen and (max-width: 959px) {
@@ -563,7 +573,7 @@ footer {
     font-size: 1.8rem;
     text-align: center;
     margin-top: 0;
-    margin-bottom: .5em;
+    margin-bottom: 0.5em;
   }
   .flow i {
     display: block;
@@ -661,14 +671,16 @@ footer {
 /* Web制作 */
 .server {
   background-image: url(../img/serverBG-L.jpg), url(../img/serverBG-R.jpg);
-  background-position: 0 50%, 0 50%;
+  background-position:
+    0 50%,
+    0 50%;
   background-repeat: no-repeat;
   background-size: cover;
 }
 .server .circle-block {
   padding: 2em;
   background-color: #1d1815;
-  opacity: .8;
+  opacity: 0.8;
 }
 .server .contents {
   margin: 0 auto;
@@ -717,7 +729,9 @@ footer {
 }
 @media screen and (min-width: 960px) {
   .server {
-    background-position: 0 50%, 100% 50%;
+    background-position:
+      0 50%,
+      100% 50%;
     background-size: 60%, 60%;
   }
   .server .circle-block {
@@ -823,7 +837,8 @@ footer {
 }
 /* 特定商取引に関する表記 */
 @media screen and (max-width: 599px) {
-  .law table th, .law table td {
+  .law table th,
+  .law table td {
     display: block;
   }
   .law table th {
@@ -842,8 +857,9 @@ footer {
     margin-left: auto;
     border-top: 1px solid #eaeaea;
   }
-  .law table th, .law table td {
-    padding: .5em .7em;
+  .law table th,
+  .law table td {
+    padding: 0.5em 0.7em;
     border-bottom: 1px solid #eaeaea;
   }
   .law table th {
@@ -851,7 +867,8 @@ footer {
   }
 }
 /* お問い合わせフォーム */
-.contact table th, .contact table td {
+.contact table th,
+.contact table td {
   display: block;
 }
 .contact table th {
@@ -892,64 +909,64 @@ footer {
   font-size: 14px;
   font-size: 1.4rem;
   border: 1px solid #eaeaea;
-  padding: .3em .5em;
+  padding: 0.3em 0.5em;
   background-color: #fdf9f4;
 }
 .mailform textarea {
   padding: 0.5em;
   resize: vertical;
 }
-.mailform input[type="button"],
-.mailform input[type="checkbox"],
-.mailform input[type="radio"],
-.mailform input[type="reset"],
-.mailform input[type="submit"],
+.mailform input[type='button'],
+.mailform input[type='checkbox'],
+.mailform input[type='radio'],
+.mailform input[type='reset'],
+.mailform input[type='submit'],
 .mailform label {
   cursor: pointer;
 }
-.mailform input[type="checkbox"],
-.mailform input[type="radio"] {
+.mailform input[type='checkbox'],
+.mailform input[type='radio'] {
   vertical-align: -2px;
   padding: 0;
 }
-.mailform input[type="button"],
-.mailform input[type="reset"],
-.mailform input[type="submit"] {
+.mailform input[type='button'],
+.mailform input[type='reset'],
+.mailform input[type='submit'] {
   -webkit-appearance: button;
   font-size: 12px;
   font-size: 1.2rem;
   border: 0;
-  padding: .5em .8em;
+  padding: 0.5em 0.8em;
   background-color: #59493f;
   color: #fff;
 }
-.mailform input[type="button"]:hover,
-.mailform input[type="reset"]:hover,
-.mailform input[type="submit"]:hover {
+.mailform input[type='button']:hover,
+.mailform input[type='reset']:hover,
+.mailform input[type='submit']:hover {
   background-color: #e24c38;
 }
 .mailform ::-webkit-input-placeholder {
   color: rgba(51, 51, 51, 0.5);
-  font-family: "メイリオ", "Hiragino Kaku Gothic Pro", sans-serif;
+  font-family: 'メイリオ', 'Hiragino Kaku Gothic Pro', sans-serif;
 }
 .mailform :-moz-placeholder {
   color: rgba(51, 51, 51, 0.5);
-  font-family: "メイリオ", "Hiragino Kaku Gothic Pro", sans-serif;
+  font-family: 'メイリオ', 'Hiragino Kaku Gothic Pro', sans-serif;
 }
 .mailform ::-moz-placeholder {
   color: rgba(51, 51, 51, 0.5);
-  font-family: "メイリオ", "Hiragino Kaku Gothic Pro", sans-serif;
+  font-family: 'メイリオ', 'Hiragino Kaku Gothic Pro', sans-serif;
   opacity: 1;
 }
 .mailform :-ms-input-placeholder {
   color: rgba(51, 51, 51, 0.5);
-  font-family: "メイリオ", "Hiragino Kaku Gothic Pro", sans-serif;
+  font-family: 'メイリオ', 'Hiragino Kaku Gothic Pro', sans-serif;
 }
 .mailform th {
   margin-bottom: 5px;
 }
-.mailform input[type="text"],
-.mailform input[type="email"],
+.mailform input[type='text'],
+.mailform input[type='email'],
 .mailform textarea {
   width: 100% !important;
   border-radius: 3px;
@@ -1005,7 +1022,7 @@ footer {
   margin-right: 5px;
 }
 .wagara-sample p {
-  margin-top: .5em;
+  margin-top: 0.5em;
   margin-bottom: 1.2em;
 }
 
@@ -1016,7 +1033,7 @@ footer {
 /* clearfix */
 .clearfix:before,
 .clearfix:after {
-  content: "";
+  content: '';
   display: table;
 }
 
@@ -1116,7 +1133,7 @@ footer {
 
 /* table　形を崩さず表示 */
 .overflow-x {
-  min-height: .01%;
+  min-height: 0.01%;
   overflow-x: auto;
   white-space: nowrap;
 }
@@ -1134,7 +1151,8 @@ footer {
 }
 
 /* 文字と画像の入れ替え */
-.logo a, .title {
+.logo a,
+.title {
   height: 0;
   overflow: hidden;
   background-repeat: no-repeat;
@@ -1347,10 +1365,12 @@ footer {
   color: #fff;
   background: #c00;
 }
-.browsehappy a:link, .browsehappy a:visited {
+.browsehappy a:link,
+.browsehappy a:visited {
   color: #fff;
 }
-.browsehappy a:hover, .browsehappy a:active {
+.browsehappy a:hover,
+.browsehappy a:active {
   color: #fff;
   text-decoration: none;
 }
@@ -1385,14 +1405,12 @@ footer {
   display: block;
   width: 50px;
   height: 50px;
-  background: #e24c38 url("../img/pagetop.png") no-repeat center center;
+  background: #e24c38 url('../img/pagetop.png') no-repeat center center;
   background-size: cover;
   border-radius: 50%;
   text-indent: -9999px;
   overflow: hidden;
 }
-
-
 
 /*
 *    Toppage
@@ -1410,7 +1428,8 @@ body.toppage {
 .toppage {
   /* 英文 */
 }
-.toppage .top, .toppage .bottom {
+.toppage .top,
+.toppage .bottom {
   background-color: transparent;
 }
 .toppage .contents {

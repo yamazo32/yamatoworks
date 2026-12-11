@@ -36,7 +36,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ✅ スムーススクロール（ページ内アンカーリンク）
   const anchorLinks = document.querySelectorAll('a[href^="#"]');
-  anchorLinks.forEach(link => {
+  anchorLinks.forEach((link) => {
     link.addEventListener('click', function (e) {
       const href = this.getAttribute('href');
       const target = document.querySelector(href === '#' || href === '' ? 'html' : href);
@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // ✅ ロールオーバー（画像 _off / _on 切り替え）
   const images = document.querySelectorAll('img');
-  images.forEach(img => {
+  images.forEach((img) => {
     const originalSrc = img.getAttribute('src');
     if (!originalSrc || !originalSrc.includes('_off')) return;
 
