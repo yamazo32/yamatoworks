@@ -12,43 +12,23 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-
 # environment variables
 .env
-.env.production
+.env.*
 
 # macOS-specific files
 .DS_Store
+Thumbs.db
 
 # jetbrains setting folder
 .idea/
-# 依存パッケージ
-node_modules/
-
-# ビルド成果物（ビルド先 dist）
-dist/
-
-# ログファイル
-*.log
 
 # エディタ・IDE関連設定
-.vscode/
-.idea/
-
-# Astroのキャッシュや一時ファイル
-.astro/
-
-# 環境変数ファイル（秘密情報）
-.env
-.env.local
-.env.*.local
+.vscode/*
+!.vscode/settings.json
 
 # TypeScriptビルド成果物（tsc使用時）
 *.tsbuildinfo
-
-# OS固有ファイル
-.DS_Store
-Thumbs.db
 
 # 一時ファイル
 *.swp

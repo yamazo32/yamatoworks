@@ -4,6 +4,8 @@ module.exports = {
 
   // JavaScriptの文字列はシングルクォーテーション
   singleQuote: true,
+  jsxSingleQuote: false,
+  semi: true,
 
   // インデントはスペース2つ
   tabWidth: 2,
@@ -13,6 +15,12 @@ module.exports = {
 
   // 改行コードはLF
   endOfLine: 'lf',
+
+  // 1行あたりの最大文字数
+  printWidth: 100,
+
+  // Markdownの折り返しは自動変更しない
+  proseWrap: 'preserve',
 };
 
 // ----------------------------------------
@@ -46,8 +54,8 @@ module.exports = {
 // 既存ファイルの一括整形
 // ----------------------------------------
 //
-// プロジェクトルートで実行
-//
+// プロジェクトルートでチェック。実行
+// npx prettier --check "src/**/*.{astro,js,ts,jsx,tsx,css,json}"
 // npx prettier --write "src/**/*.{astro,js,ts,jsx,tsx,css,json}"
 //
 // ----------------------------------------
