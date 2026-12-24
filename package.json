@@ -17,6 +17,6 @@
   },
   "devDependencies": {
     "prettier-plugin-astro": "^1.1.2",
-    "sass": "^1.109.0"
+    "sass": "^2.2.0"
   }
 }
