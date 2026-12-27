@@ -3,6 +3,7 @@ dist/
 .astro/
 
 # External libraries
+public/mailform/
 public/vendor/
 
 # Generated files
