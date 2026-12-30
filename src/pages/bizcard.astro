@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../utils/url';
 ---
 
 <BaseLayout
@@ -35,7 +36,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <h2 class="title">名刺印刷</h2>
       <div class="columns clearfix">
         <div class="column-right">
-          <img src={`${import.meta.env.BASE_URL}img/bizcard_img-catch.png`} alt="名刺印刷" />
+          <img src={withBase('/img/bizcard_img-catch.png')} alt="名刺印刷" />
         </div>
         <div class="column-left">
           <h3 class="sub-title">
@@ -50,7 +51,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </p>
           <div>
             さらに詳しく知りたい、あるいはご質問等ございましたら、お気軽に
-            <a href={`${import.meta.env.BASE_URL}contact/`}>お問合せフォーム</a>
+            <a href={withBase('/contact/')}>お問合せフォーム</a>
             よりお問い合わせください。
           </div>
         </div>
@@ -126,20 +127,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <h2 class="title">名刺サンプル</h2>
       <div class="columns clearfix">
         <div class="column-left">
-          <img
-            class="align-center"
-            src={`${import.meta.env.BASE_URL}img/bizcard_img-fude.png`}
-            alt="筆文字"
-          />
+          <img class="align-center" src={withBase('/img/bizcard_img-fude.png')} alt="筆文字" />
         </div>
         <div class="column-right fude">
           <h3 class="brackets-title">筆文字</h3>
           <p>
             筆文字を利用した和風名刺は、きもの/陶芸/茶道/華道をはじめ飲食店など、馴染みのある方々からご愛顧いただいております。
           </p>
-          <div>
-            <a href={`${import.meta.env.BASE_URL}sample_fude/`}>サンプルはこちら</a>
-          </div>
+          <!-- <div>
+            <a href={withBase('/sample_fude/')}>サンプルはこちら</a>
+          </div> -->
         </div>
       </div>
       <!-- /.columns -->
@@ -148,7 +145,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="column-right">
           <img
             class="align-center"
-            src={`${import.meta.env.BASE_URL}img/bizcard_img-wagara.png`}
+            src={withBase('/img/bizcard_img-wagara.png')}
             alt="伝統文様（和柄）"
           />
         </div>
@@ -157,29 +154,25 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <p>
             伝統模様の和柄を使用した和風名刺は、インパクトを与えることも違いなし！男女とわず支持を得ております。さまざまな、日本独特の和風柄であなたの名刺を飾ってみてはいかがでしょうか。
           </p>
-          <div>
-            <a href={`${import.meta.env.BASE_URL}sample_wagara/`}>サンプルはこちら</a>
-          </div>
+          <!-- <div>
+            <a href={withBase('/sample_wagara/')}>サンプルはこちら</a>
+          </div> -->
         </div>
       </div>
       <!-- /.columns -->
       <hr />
       <div class="columns clearfix">
         <div class="column-left">
-          <img
-            class="align-center"
-            src={`${import.meta.env.BASE_URL}img/bizcard_img-biz.png`}
-            alt="ビジネス"
-          />
+          <img class="align-center" src={withBase('/img/bizcard_img-biz.png')} alt="ビジネス" />
         </div>
         <div class="column-right biz">
           <h3 class="brackets-title">ビジネス</h3>
           <p>
             日本サイズの91×55をはじめ、カードサイズの86×52や欧米サイズの89×50など取り扱いはさまざまで、その他にも希望サイズでの作成が可能です。多言語にも対応。
           </p>
-          <div>
-            <a href={`${import.meta.env.BASE_URL}sample_biz/`}>サンプルはこちら</a>
-          </div>
+          <!-- <div>
+            <a href={withBase('/sample_biz/')}>サンプルはこちら</a>
+          </div> -->
         </div>
       </div>
       <!-- /.columns -->
@@ -195,7 +188,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         目安となる料金を提示しております。
         <br />
         詳しくは
-        <a href={`${import.meta.env.BASE_URL}contact/`}>お問合せフォーム</a>より
+        <a href={withBase('/contact/')}>お問合せフォーム</a>より
         <span>お問合せください。</span>
       </p>
       <h3 class="brackets-title">デザイン料</h3>

@@ -5,6 +5,7 @@
 // import "../styles/font-awesome.min.css";
 import HeaderMenu from '../components/HeaderMenu.astro';
 import FooterMenu from '../components/FooterMenu.astro';
+import { withBase } from '../utils/url';
 
 interface Props {
   title: string;
@@ -48,9 +49,9 @@ const {
     {description && <meta name="description" content={description} />}
     {keywords && <meta name="keywords" content={keywords} />}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="shortcut icon" href={`${import.meta.env.BASE_URL}favicon.ico`} />
-    <link rel="stylesheet" href={`${import.meta.env.BASE_URL}styles/style.css`} />
-    <link rel="stylesheet" href={`${import.meta.env.BASE_URL}styles/font-awesome.min.css`} />
+    <link rel="shortcut icon" href={withBase('/favicon.ico')} />
+    <link rel="stylesheet" href={withBase('/styles/style.css')} />
+    <link rel="stylesheet" href={withBase('/styles/font-awesome.min.css')} />
     <slot name="head" />
   </head>
   <body class:list={[bodyClass]}>
@@ -68,7 +69,7 @@ const {
       <header class="wrapper header clearfix">
         <div class="site">
           <h1 class="logo">
-            <a href={`${import.meta.env.BASE_URL}`}>デザイン・WEB制作｜ヤマトワークス</a>
+            <a href={withBase('/')}>デザイン・WEB制作｜ヤマトワークス</a>
           </h1>
           <p class="hidden">
             和風名刺は日本伝統文様を施したもので、きもの/華道/茶道の日本伝統文化を支える方たちのアイテムとし最適。
@@ -100,6 +101,6 @@ const {
       <!-- /.wrapper -->
     </div>
     <!-- /.bottom -->
-    <Fragment set:html={`<script src="${import.meta.env.BASE_URL}js/main.js" defer></script>`} />
+    <Fragment set:html={`<script src="${withBase('/js/main.js')}" defer></script>`} />
   </body>
 </html>

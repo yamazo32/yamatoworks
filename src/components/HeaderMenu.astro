@@ -1,5 +1,6 @@
 ---
 // src/components/HeaderMenu.astro
+import { withBase } from '../utils/url';
 ---
 
 <div class="header-block">
@@ -9,44 +10,44 @@
   <nav>
     <ul class="header-navi primary-level" id="menu">
       <li>
-        <a href={`${import.meta.env.BASE_URL}web/`}>
+        <a href={withBase('/web/')}>
           <i class="fa fa-desktop" aria-hidden="true"></i>WEB制作
           <span class="hidden-sm">運営管理</span>
         </a>
       </li>
-      <!-- <li>
-        <a href={`${import.meta.env.BASE_URL}print/`}>
+      <li>
+        <a href={withBase('/print/')}>
           <i class="fa fa-print" aria-hidden="true"></i>各種印刷
           <span class="hidden-sm">デザイン</span>
         </a>
         <ul class="second-level">
           <li>
-            <a href={`${import.meta.env.BASE_URL}bizcard/`}>名刺印刷</a>
+            <a href={withBase('/bizcard/')}>名刺印刷</a>
             <ul class="third-level">
               <li>
-                <a href={`${import.meta.env.BASE_URL}sample_wagara/`}>
+                <a href={withBase('/sample_wagara/')}>
                   伝統文様<span class="visible-xs">（和柄）サンプル</span>
                 </a>
               </li>
               <li>
-                <a href={`${import.meta.env.BASE_URL}sample_fude/`}>
+                <a href={withBase('/sample_fude/')}>
                   筆文字名刺<span class="visible-xs">サンプル</span>
                 </a>
               </li>
               <li>
-                <a href={`${import.meta.env.BASE_URL}sample_biz/`}>
+                <a href={withBase('/sample_biz/')}>
                   ビジネス名刺<span class="visible-xs">サンプル</span>
                 </a>
               </li>
             </ul>
           </li>
           <li>
-            <a href={`${import.meta.env.BASE_URL}envelope/`}>封筒印刷</a>
+            <a href={withBase('/envelope/')}>封筒印刷</a>
           </li>
         </ul>
-      </li> -->
+      </li>
       <li>
-        <a href={`${import.meta.env.BASE_URL}pc/`}>
+        <a href={withBase('/pc/')}>
           <i class="fa fa-keyboard-o" aria-hidden="true"></i>
           <span class="hidden-sm">
             パソコン<span class="hidden-sm">サポート</span>
@@ -55,13 +56,13 @@
         </a>
       </li>
       <li>
-        <a href={`${import.meta.env.BASE_URL}contact/`}>
+        <a href={withBase('/contact/')}>
           <i class="fa fa-envelope-o" aria-hidden="true"></i>お問合せ
           <span class="hidden-sm">フォーム</span>
         </a>
       </li>
       <li class="visible-xs">
-        <a href={`${import.meta.env.BASE_URL}law/`}>
+        <a href={withBase('/law/')}>
           <i class="fa fa-building-o" aria-hidden="true"></i>
           特定商取引に関する表記
         </a>

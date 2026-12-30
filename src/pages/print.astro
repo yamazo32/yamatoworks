@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../utils/url';
 ---
 
 <BaseLayout
@@ -41,14 +42,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <br />
         とりあえず、聞くのはタダなので・・・
         <br />
-        <a href={`${import.meta.env.BASE_URL}contact/`}>> お問合せフォーム</a>
+        <a href={withBase('/contact/')}>> お問合せフォーム</a>
         を使ってくれ！
       </h3>
       <div>
-        <a href={`${import.meta.env.BASE_URL}bizcard/`}>名刺・カード</a> / 二つ折り名刺・カード /
-        型抜きカード / 特殊加工カード / トレーディングカード / 横断幕・大型出力 / フラッグ・のぼり /
-        エアー看板 / 会員カード（プラスチック） / 販促用マグネット / 商品タグ / はがき /{' '}
-        <a href={`${import.meta.env.BASE_URL}envelope/`}>オリジナル封筒</a> / シール・ステッカー /
+        <a href={withBase('/bizcard/')}>名刺・カード</a> / 二つ折り名刺・カード / 型抜きカード /
+        特殊加工カード / トレーディングカード / 横断幕・大型出力 / フラッグ・のぼり / エアー看板 /
+        会員カード（プラスチック） / 販促用マグネット / 商品タグ / はがき /{' '}
+        <a href={withBase('/envelope/')}>オリジナル封筒</a> / シール・ステッカー /
         チラシ・フライヤー / カタログ / ポスター / 中綴じ冊子 / 無線綴じ冊子 / メニュー印刷 /
         USBメモリ / カレンダー / うちわ / 付箋(ポストイット) / ダンボール箱 / マウスパッド /
         Tシャツ・ウェア / オリジナルタオル / 名入れボールペン / 刺繍キャップ / 帽子・キャップ /
@@ -64,11 +65,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <h2 class="title">伝票</h2>
       <div class="columns clearfix">
         <div class="column-right">
-          <img
-            class="align-center"
-            src={`${import.meta.env.BASE_URL}img/print_img-slip.png`}
-            alt="伝票"
-          />
+          <img class="align-center" src={withBase('/img/print_img-slip.png')} alt="伝票" />
         </div>
         <div class="column-left">
           <h3 class="sub-title">
@@ -81,7 +78,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </p>
           <div>
             さらに詳しく知りたい、あるいはご質問等ございましたら、お気軽に
-            <a href={`${import.meta.env.BASE_URL}contact/`}>お問合せフォーム</a>
+            <a href={withBase('/contact/')}>お問合せフォーム</a>
             よりお問い合わせください。
           </div>
         </div>
@@ -99,7 +96,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="column-left">
           <img
             class="align-center"
-            src={`${import.meta.env.BASE_URL}img/print_img-pvc.png`}
+            src={withBase('/img/print_img-pvc.png')}
             alt="会員・ポイントカード"
           />
         </div>
@@ -116,7 +113,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </p>
           <div>
             さらに詳しく知りたい、あるいはご質問等ございましたら、お気軽に
-            <a href={`${import.meta.env.BASE_URL}contact/`}>お問合せフォーム</a>
+            <a href={withBase('/contact/')}>お問合せフォーム</a>
             よりお問い合わせください。
           </div>
         </div>
@@ -134,7 +131,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="column-right">
           <img
             class="align-center"
-            src={`${import.meta.env.BASE_URL}img/print_img-flag.png`}
+            src={withBase('/img/print_img-flag.png')}
             alt="のぼり・横断幕"
           />
         </div>
@@ -151,7 +148,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </p>
           <div>
             さらに詳しく知りたい、あるいはご質問等ございましたら、お気軽に
-            <a href={`${import.meta.env.BASE_URL}contact/`}>お問合せフォーム</a>
+            <a href={withBase('/contact/')}>お問合せフォーム</a>
             よりお問い合わせください。
           </div>
         </div>
@@ -169,7 +166,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="column-left">
           <img
             class="align-center"
-            src={`${import.meta.env.BASE_URL}img/print_img-packing.png`}
+            src={withBase('/img/print_img-packing.png')}
             alt="ダンボール・梱包材"
           />
         </div>
@@ -186,7 +183,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </p>
           <div>
             さらに詳しく知りたい、あるいはご質問等ございましたら、お気軽に
-            <a href={`${import.meta.env.BASE_URL}contact/`}>お問合せフォーム</a>
+            <a href={withBase('/contact/')}>お問合せフォーム</a>
             よりお問い合わせください。
           </div>
         </div>

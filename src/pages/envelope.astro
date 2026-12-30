@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { withBase } from '../utils/url';
 ---
 
 <BaseLayout
@@ -35,11 +36,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <h2 class="title">封筒印刷</h2>
       <div class="columns clearfix">
         <div class="column-right">
-          <img
-            class="align-center"
-            src={`${import.meta.env.BASE_URL}img/envelope_img-catch.png`}
-            alt="封筒印刷"
-          />
+          <img class="align-center" src={withBase('/img/envelope_img-catch.png')} alt="封筒印刷" />
         </div>
         <div class="column-left">
           <h3 class="sub-title">
@@ -57,7 +54,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           </p>
           <div>
             さらに詳しく知りたい、あるいはご質問等ございましたら、お気軽に
-            <a href={`${import.meta.env.BASE_URL}contact/`}>お問合せフォーム</a>
+            <a href={withBase('/contact/')}>お問合せフォーム</a>
             よりお問い合わせください。
           </div>
         </div>
@@ -136,7 +133,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         </p>
         <img
           class="align-center"
-          src={`${import.meta.env.BASE_URL}img/envelope_img-origin.png`}
+          src={withBase('/img/envelope_img-origin.png')}
           alt="オリジナル封筒サンプル"
         />
       </div>
@@ -151,7 +148,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         </p>
         <img
           class="align-center"
-          src={`${import.meta.env.BASE_URL}img/envelope_img-craft.png`}
+          src={withBase('/img/envelope_img-craft.png')}
           alt="クラフト封筒サンプル"
         />
       </div>
@@ -162,7 +159,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <p>ツルツルした紙を使用した淡い色の封筒で、印刷の仕上がりがとても綺麗です。</p>
         <img
           class="align-center"
-          src={`${import.meta.env.BASE_URL}img/envelope_img-half.png`}
+          src={withBase('/img/envelope_img-half.png')}
           alt="ハーフトーン封筒サンプル"
         />
       </div>
@@ -179,7 +176,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         目安となる料金を提示しております。
         <br />
         詳しくは
-        <a href={`${import.meta.env.BASE_URL}contact/`}>お問合せフォーム</a>より
+        <a href={withBase('/contact/')}>お問合せフォーム</a>より
         <span>お問合せください。</span>
       </p>
       <h3 class="brackets-title">デザイン料</h3>
@@ -304,7 +301,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
               <ul class="notes">
                 <li>
                   窓付き・両面テープ・蓋印刷などオプションがございます。
-                  <a href={`${import.meta.env.BASE_URL}contact/`}>こちら</a>
+                  <a href={withBase('/contact/')}>こちら</a>
                   よりお気軽にご相談下さい。
                 </li>
                 <li>
