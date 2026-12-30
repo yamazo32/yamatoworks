@@ -1,30 +1,87 @@
 ---
-import ErrorLayout from '../layouts/ErrorLayout.astro';
-Astro.response.status = 404;
+import { withBase } from '../utils/url';
 ---
 
-<ErrorLayout
-  title="404 Not Found"
-  errorNumber="404"
-  errorName="ページが見つかりません"
-  errorMessage="お探しのページは存在しないか、移動した可能性があります。"
-  robots="noindex,"
-/>
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>404 Not Found</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
 
-<!-- <ErrorLayout
-  title="401 Unauthorized"
-  errorNumber="401"
-  errorName="Unauthorized"
-  errorMessage="このエラーは、ページ閲覧にはパスワード認証が必要だが、正しく認証されなかったことを意味します。"
-  robots="noindex,"
-/> -->
+      html,
+      body {
+        margin: 0;
+        min-height: 100%;
+      }
 
-<!-- <ErrorLayout title="403 Forbidden" errorNumber="403" errorName="Forbidden" errorMessage="このエラーは、ページ閲覧にアクセス許可がなかったことを意味します。" robots="noindex," /> -->
+      body {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem 1rem;
+        font-family: sans-serif;
+        /* 背景色や背景画像に変更 */
+        background-color: #fdf9f4;
+      }
 
-<!-- <ErrorLayout
-  title="500 Internal Server Error"
-  errorNumber="500"
-  errorName="Internal Server Error"
-  errorMessage="このエラーは、CGIやPHPなど内部参照におけるエラーのため、ページが表示できないことを意味します。"
-  robots="noindex,"
-/> -->
+      .error-404-card {
+        max-width: 520px;
+        width: 100%;
+        text-align: center;
+        /* background: #ffffff; */
+        padding: 2.5rem 1.5rem;
+        border-radius: 8px;
+      }
+
+      .error-404-logo {
+        max-height: 48px;
+        width: auto;
+        margin: 0 auto 1rem;
+        display: block;
+      }
+
+      .error-404-code {
+        font-size: 3rem;
+        font-weight: bold;
+        line-height: 1.1;
+        margin: 0 0 0.5rem;
+      }
+
+      .error-404-path-wrap {
+        word-break: break-all;
+        margin: 1rem 0 1.5rem;
+      }
+
+      .error-404-home {
+        display: inline-block;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="error-404-card">
+      <img src={withBase('/img/logo.png')} alt="yamatoworks.net" class="error-404-logo" />
+      <p class="error-404-code">404</p>
+      <p class="error-404-message">お探しのページは見つかりませんでした。</p>
+      <p class="error-404-path-wrap">
+        Path: <code id="not-found-path"></code>
+      </p>
+      <a href={withBase('/')} class="error-404-home">
+        トップページへ戻る
+      </a>
+    </div>
+
+    <script is:inline>
+      const pathEl = document.getElementById('not-found-path');
+      if (pathEl) {
+        pathEl.textContent = window.location.pathname;
+      }
+    </script>
+  </body>
+</html>
